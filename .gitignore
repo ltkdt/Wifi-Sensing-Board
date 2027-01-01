@@ -1,0 +1,50 @@
+# KiCad lock & autosave files
+*.lck
+~*.lck
+_autosave-*
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+
+# KiCad 10 history, backups & local backups
+.history/
+*-backups/
+*.bak
+*.bak_*
+*-bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_dru-bak
+
+# Per-user project UI state & caches
+*.kicad_prl
+fp-info-cache
+sym-lib-table.bak
+fp-lib-table.bak
+
+# Temporary / generated netlist, routing, and report files
+*.net
+*.dsn
+*.ses
+*.rpt
+*-erc.json
+*-drc.json
+*.csv
+*.pos
+*.drl
+*.gbr
+*.gbrjob
+
+# Exported manufacturing & cached datasheet directories
+gerber/
+gerbers/
+jlcpcb/
+production/
+datasheets/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+*~
+*.swp
